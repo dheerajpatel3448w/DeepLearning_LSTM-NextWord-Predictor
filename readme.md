@@ -27,6 +27,23 @@ This project predicts the next word(s) based on user input text using a trained 
 
 ---
 
+📊 Dataset Information
+
+Dataset: quote.csv
+
+Total Sentences: ~3,000
+
+Domain: Quotes / Short Text Sequences
+
+Preprocessing: Tokenization + Sequence Padding
+
+Training Objective: Next-word prediction
+
+“Due to limited dataset size, the model may generate repetitive outputs.”
+
+“This project demonstrates sequence modeling concepts rather than large-scale language modeling.”
+
+
 ## 📂 Project Structure
 
 
